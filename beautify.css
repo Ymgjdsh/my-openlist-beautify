@@ -1,0 +1,1424 @@
+/* 去除通知栏 右上角 X */
+.notify-render .hope-close-button {
+  display: none;
+}
+/*去掉底部*/
+.footer {
+  display: none !important;
+}
+
+/*
+图片API用法点进去都会有食用说明的,API来自网络不保证时效性稳定性自己测试
+樱花：https://www.dmoe.cc
+夏沫：https://cdn.seovx.com
+搏天：https://api.btstu.cn/doc/sjbz.php
+姬长信：https://github.com/insoxin/API
+小歪：https://api.ixiaowai.cn/
+保罗：https://api.paugram.com
+墨天逸：https://api.mtyqx.cn
+岁月小筑：https://img.xjh.me
+东方Project：https://img.paulzzh.com
+*/
+/*白天背景图*/
+.hope-ui-light {
+  background-image: url("https://www.dmoe.cc/random.php") !important;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position-x: center;
+}
+/*夜间背景图*/
+.hope-ui-dark {
+  background-image: url("https://pic.rmb.bdstatic.com/bjh/ebe942a9de49856f389c65f25a338335.png") !important;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position-x: center;
+}
+
+/*主列表白天模式透明*/
+.obj-box.hope-stack.hope-c-dhzjXW.hope-c-PJLV.hope-c-PJLV-igScBhH-css {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+}
+/*主列表夜间模式透明*/
+.obj-box.hope-stack.hope-c-dhzjXW.hope-c-PJLV.hope-c-PJLV-iigjoxS-css {
+  background-color: rgb(0 0 0 / 50%) !important;
+}
+/*readme白天模式透明*/
+.hope-c-PJLV.hope-c-PJLV-ikSuVsl-css {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+}
+/*readme夜间模式透明*/
+.hope-c-PJLV.hope-c-PJLV-iiuDLME-css {
+  background-color: rgb(0 0 0 / 50%) !important;
+}
+
+/*顶部右上角切换按钮透明*/
+.hope-ui-light .hope-c-ivMHWx-hZistB-cv.hope-icon-button {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+}
+.hope-ui-dark .hope-c-ivMHWx-hZistB-cv.hope-icon-button {
+  background-color: rgb(0 0 0 / 50%) !important;
+}
+
+/*右下角侧边栏按钮透明 第一个是白天 第二个是夜间*/
+.hope-ui-light .hope-c-PJLV-ijgzmFG-css {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+}
+.hope-ui-dark .hope-c-PJLV-ijgzmFG-css {
+  background-color: rgb(0 0 0 / 50%) !important;
+}
+/*白天模式代码块透明*/
+.hope-ui-light pre {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+/*夜间模式代码块透明*/
+.hope-ui-dark pre {
+  background-color: rgba(255, 255, 255, 0) !important;
+}
+
+/*左侧侧边栏目录*/
+/*白天模式*/
+.hope-ui-light .hope-c-PJLV-ieGWMbI-css {
+  background: rgba(255, 255, 255, 0.5) !important;
+}
+/*夜间模式*/
+.hope-ui-dark .hope-c-PJLV-ieGWMbI-css {
+  background-color: rgb(0 0 0 / 50%) !important;
+}
+/* 返回顶部 */
+.hope-c-PJLV-ihVEsOa-css {
+  background: rgba(255, 255, 255, 0.5) !important;
+}
+.hope-ui-dark .hope-c-PJLV-ihVEsOa-css {
+  background-color: rgb(0 0 0 / 50%) !important;
+}
+
+/*顶部*/
+#root > .header {
+  background: rgba(255, 255, 255, 0);
+}
+/*导航条*/
+/*白天模式*/
+.hope-ui-light .body > .nav {
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: var(--hope-radii-xl);
+}
+/*夜间模式*/
+.hope-ui-dark .body > .nav {
+  background-color: rgb(0 0 0 / 50%);
+  border-radius: var(--hope-radii-xl);
+}
+/*隐藏导航条遮罩*/
+.body > .nav::after {
+  display: none;
+}
+
+/*底部CSS，.App .table这三个一起的*/
+dibu {
+  border-top: 0px;
+  position: relative; /* 改为relative，避免绝对定位导致高度问题 */
+  bottom: 0;
+  width: 100%;
+  margin: 0px;
+  padding: 0px;
+}
+.App {
+  min-height: 85vh;
+}
+.table {
+  margin: auto;
+}
+
+/*全局字体*/
+* {
+  font-family: LXGW WenKai;
+}
+* {
+  font-weight: bold;
+}
+body {
+  font-family: LXGW WenKai;
+}
+
+/* ==================== 优化后的Twikoo评论区样式 ==================== */
+/* 评论容器 - 进一步变窄 */
+.tk-container,
+#tcomment {
+  max-width: min(
+    85%,
+    640px
+  ) !important; /* 进一步变窄：从720px改为640px */
+  margin: 0 auto !important;
+  padding: 20px !important;
+  border-radius: 20px !important;
+
+  /* 毛玻璃效果 - iOS风格 */
+  backdrop-filter: blur(20px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
+  background: rgba(255, 255, 255, 0.25) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* 夜间模式调整 */
+.hope-ui-dark .tk-container,
+.hope-ui-dark #tcomment {
+  background: rgba(0, 0, 0, 0.25) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* 评论输入区域 - 进一步变窄 */
+.tk-comment-input {
+  max-width: 100% !important;
+  margin: 0 auto !important;
+  border-radius: 16px !important;
+  padding: 20px !important;
+
+  /* 毛玻璃效果 */
+  backdrop-filter: blur(15px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(15px) saturate(180%) !important;
+  background: rgba(255, 255, 255, 0.3) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* 夜间模式输入区域 */
+.hope-ui-dark .tk-comment-input {
+  background: rgba(0, 0, 0, 0.3) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* 单个评论项 - 限制宽度，不铺满 */
+.tk-comment {
+  max-width: 100% !important;
+  width: 100% !important;
+  backdrop-filter: blur(10px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(10px) saturate(180%) !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 16px !important;
+  padding: 16px !important;
+  margin-bottom: 16px !important;
+  box-sizing: border-box !important;
+}
+
+/* 夜间模式评论项 */
+.hope-ui-dark .tk-comment {
+  background: rgba(0, 0, 0, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+/* 评论内容区域 - 防止过宽 */
+.tk-content {
+  max-width: 100% !important;
+  width: 100% !important;
+  line-height: 1.6 !important;
+  font-size: 14px !important;
+  word-break: break-word !important;
+  overflow-wrap: break-word !important;
+}
+
+/* 评论回复区域 */
+.tk-reply {
+  max-width: 100% !important;
+  width: 100% !important;
+  margin-top: 16px !important;
+  padding-left: 16px !important;
+  border-left: 3px solid rgba(102, 126, 234, 0.3) !important;
+  box-sizing: border-box !important;
+}
+
+/* 评论输入框 - 宽度限制 */
+.tk-input.el-textarea,
+.tk-input.el-textarea .el-textarea__inner,
+.tk-textarea .el-textarea__inner {
+  max-width: 100% !important;
+  width: 100% !important;
+  border-radius: 12px !important;
+  padding: 12px !important;
+  background: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-sizing: border-box !important;
+}
+
+/* 夜间模式输入框 */
+.hope-ui-dark .tk-input.el-textarea .el-textarea__inner,
+.hope-ui-dark .tk-textarea .el-textarea__inner {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #e2e8f0 !important;
+}
+
+/* 评论提交按钮 */
+.tk-comment-btn {
+  border-radius: 12px !important;
+  background: linear-gradient(
+    135deg,
+    #667eea 0%,
+    #764ba2 100%
+  ) !important;
+  border: none !important;
+  color: white !important;
+  font-weight: 600 !important;
+  padding: 10px 24px !important;
+  transition: all 0.3s ease !important;
+}
+
+.tk-comment-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4) !important;
+}
+
+/* 移动端响应式调整 */
+@media (max-width: 768px) {
+  .tk-container,
+  #tcomment {
+    max-width: 92% !important;
+    padding: 16px !important;
+    margin: 0 auto 20px auto !important;
+    border-radius: 16px !important;
+  }
+
+  .tk-comment-input {
+    padding: 16px !important;
+    border-radius: 14px !important;
+  }
+
+  .tk-comment {
+    padding: 14px !important;
+    border-radius: 14px !important;
+  }
+
+  /* 减小毛玻璃模糊度以提升移动端性能 */
+  .tk-container,
+  .tk-comment-input,
+  .tk-comment {
+    backdrop-filter: blur(10px) saturate(160%) !important;
+    -webkit-backdrop-filter: blur(10px) saturate(160%) !important;
+  }
+}
+
+/* 小屏幕手机进一步优化 */
+@media (max-width: 480px) {
+  .tk-container,
+  #tcomment {
+    max-width: 96% !important;
+    padding: 12px !important;
+    border-radius: 14px !important;
+  }
+
+  .tk-comment-input {
+    padding: 12px !important;
+  }
+
+  .tk-comment {
+    padding: 12px !important;
+  }
+
+  /* 进一步减小模糊度以优化性能 */
+  .tk-container,
+  .tk-comment-input,
+  .tk-comment {
+    backdrop-filter: blur(8px) saturate(140%) !important;
+    -webkit-backdrop-filter: blur(8px) saturate(140%) !important;
+  }
+}
+/* ==================== 优化后的Twikoo评论区样式结束 ==================== */
+
+/* 【修正】为 Twikoo 添加跳舞小人背景 */
+.tk-input.el-textarea {
+  background-image: url("https://cdn.jsdelivr.net/gh/anwen-anyi/imgAnwen/images/OuNiJiang.gif");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  transition: all 0.25s ease-in-out 0s;
+}
+/* 当用户点击输入框时，小人移动 */
+.tk-input.el-textarea:focus-within {
+  background-position-y: 120px;
+  transition: all 0.25s ease-in-out 0s;
+}
+
+/* ==================== 自定义主题切换按钮样式 ==================== */
+/* 添加在右下角设置按钮左侧的主题切换按钮 */
+.custom-theme-toggle {
+  position: fixed;
+  right: 70px; /* 在设置按钮左侧 */
+  bottom: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.hope-ui-dark .custom-theme-toggle {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.custom-theme-toggle:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hope-ui-dark .custom-theme-toggle:hover {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.custom-theme-toggle i {
+  font-size: 20px;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.hope-ui-dark .custom-theme-toggle i {
+  color: #fff;
+}
+
+/* 移动端调整 */
+@media (max-width: 768px) {
+  .custom-theme-toggle {
+    right: 65px;
+    bottom: 15px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .custom-theme-toggle i {
+    font-size: 18px;
+  }
+}
+/* ==================== 自定义主题切换按钮样式结束 ==================== */
+
+/* ==================== 音乐播放器样式修复 ==================== */
+/* 确保音乐播放器在左侧显示 */
+.aplayer {
+  z-index: 999 !important;
+}
+
+/* 音乐播放器在左侧显示 */
+.aplayer.aplayer-withlist {
+  left: 0 !important;
+  bottom: 20px !important;
+  width: 300px !important;
+}
+
+.aplayer.aplayer-withlist .aplayer-list {
+  max-height: 400px !important;
+  overflow-y: auto !important;
+}
+
+/* 音乐播放器折叠状态 */
+.aplayer.aplayer-withlist .aplayer-list {
+  display: block !important;
+}
+
+/* 确保播放器不覆盖其他内容 */
+@media (max-width: 768px) {
+  .aplayer.aplayer-withlist {
+    width: 280px !important;
+  }
+}
+/* ==================== 音乐播放器样式修复结束 ==================== */
+
+/* ==================== 密码弹窗样式 ==================== */
+#passwordMask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(10px);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: LXGW WenKai;
+}
+
+#passwordPopup {
+  width: 420px;
+  max-width: 90%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 24px;
+  padding: 40px 32px;
+  text-align: center;
+  font-family: LXGW WenKai;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+  transform: translateY(20px);
+  opacity: 0;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.popup-title {
+  margin: 0 0 12px 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.popup-subtitle {
+  margin: 0 0 30px 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.input-container {
+  position: relative;
+  margin: 25px 0;
+}
+
+.password-input {
+  width: 100%;
+  padding: 18px 20px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  outline: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  font-family: LXGW WenKai;
+}
+
+.password-input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.password-input:focus {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.1);
+}
+
+.button-container {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.verify-btn,
+.reset-btn {
+  flex: 1;
+  padding: 16px 0;
+  border-radius: 15px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+  font-family: LXGW WenKai;
+}
+
+.verify-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.3);
+}
+
+.reset-btn {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.3);
+}
+
+.verify-btn:hover,
+.reset-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.error-message {
+  color: #ff6b6b;
+  font-size: 14px;
+  margin-top: 12px;
+  min-height: 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.error-message.show {
+  opacity: 1;
+}
+
+.hint-text {
+  margin-top: 25px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  #passwordPopup {
+    padding: 30px 24px;
+    width: 90%;
+  }
+
+  .popup-title {
+    font-size: 28px;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  10%,
+  30%,
+  50%,
+  70%,
+  90% {
+    transform: translateX(-8px);
+  }
+  20%,
+  40%,
+  60%,
+  80% {
+    transform: translateX(8px);
+  }
+}
+/* ==================== 密码弹窗样式结束 ==================== */
+
+/* ==================== 点击烟花特效样式 ==================== */
+.pointer {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: #00e0ff;
+  border-radius: 50%;
+  z-index: 999999;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+
+.is-pressed .pointer {
+  display: block;
+}
+
+.is-longpress .pointer {
+  animation: pulse 0.5s infinite alternate;
+}
+
+@keyframes pulse {
+  from {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  to {
+    transform: translate(-50%, -50%) scale(1.5);
+  }
+}
+
+/* 确保点击特效画布不影响其他元素 */
+canvas[style*="pointer-events: none"] {
+  z-index: 99999 !important;
+}
+
+/* 点击特效与密码弹窗的层级关系 */
+#passwordMask {
+  z-index: 1000000 !important;
+}
+/* ==================== 点击烟花特效样式结束 ==================== */
+/* ==================== 碰撞弹窗式浮动广告样式 ==================== */
+#custom-ad-container {
+  position: fixed;
+  width: 160px;
+  z-index: 9999;
+  animation:
+    moveAd 25s linear infinite alternate,
+    bounce 3s ease-in-out infinite,
+    rotateAd 30s linear infinite;
+  pointer-events: auto;
+  display: none; /* 初始隐藏，通过JS控制显示 */
+  transform-origin: center center;
+}
+
+/* 广告链接样式 */
+#custom-ad-container a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 广告主容器 */
+#custom-ad {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  border: 1px solid #eaeaea;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+/* 添加点击提示效果 */
+#custom-ad::after {
+  content: "点击访问";
+  position: absolute;
+  bottom: -5px;
+  right: 5px;
+  background: rgba(102, 126, 234, 0.9);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 9px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+  z-index: 3;
+}
+
+#custom-ad:hover::after {
+  opacity: 1;
+}
+
+#custom-ad:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* 图片容器 */
+.ad-image-container {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+.ad-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+#custom-ad:hover .ad-image-container img {
+  transform: scale(1.1);
+}
+
+/* 广告标签 */
+.ad-label {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 2px 8px;
+  font-size: 10px;
+  border-radius: 10px;
+  font-weight: bold;
+  z-index: 3;
+}
+
+/* 关闭按钮 - 提高z-index确保在链接之上 */
+.ad-close-btn {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  width: 24px;
+  height: 24px;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+  z-index: 10; /* 提高z-index确保按钮在最上层 */
+}
+
+.ad-close-btn:hover {
+  background: rgba(255, 0, 0, 0.8);
+  transform: scale(1.1);
+}
+
+/* 为关闭按钮添加提示 */
+.ad-close-btn::after {
+  content: "关闭广告";
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+  z-index: 11;
+}
+
+.ad-close-btn:hover::after {
+  opacity: 1;
+}
+
+/* 文字区域 */
+.ad-text {
+  padding: 12px;
+  text-align: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.ad-text h4 {
+  margin: 0 0 6px 0;
+  font-size: 14px;
+  color: #333;
+  font-weight: bold;
+}
+
+.ad-text p {
+  margin: 0;
+  font-size: 11px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* 碰撞弹窗动画 */
+@keyframes moveAd {
+  0% {
+    top: 10%;
+    left: 5%;
+  }
+  15% {
+    top: 70%;
+    left: 10%;
+  }
+  30% {
+    top: 20%;
+    left: 85%;
+  }
+  45% {
+    top: 75%;
+    left: 80%;
+  }
+  60% {
+    top: 15%;
+    left: 15%;
+  }
+  75% {
+    top: 80%;
+    left: 25%;
+  }
+  90% {
+    top: 30%;
+    left: 90%;
+  }
+  100% {
+    top: 10%;
+    left: 5%;
+  }
+}
+
+/* 添加反弹效果 */
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* 旋转动画 */
+@keyframes rotateAd {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* 夜间模式适配 */
+.hope-ui-dark #custom-ad {
+  background: #2d3748;
+  border-color: #4a5568;
+}
+
+.hope-ui-dark .ad-text {
+  background: linear-gradient(135deg, #2d3748 0%, #4a5568 100%);
+}
+
+.hope-ui-dark .ad-text h4 {
+  color: #e2e8f0;
+}
+
+.hope-ui-dark .ad-text p {
+  color: #a0aec0;
+}
+
+/* 响应式设计：移动设备调整 */
+@media (max-width: 768px) {
+  #custom-ad-container {
+    width: 140px;
+    animation-duration: 20s, 3s, 25s;
+  }
+
+  .ad-image-container {
+    height: 170px;
+  }
+
+  @keyframes moveAd {
+    0% {
+      top: 5%;
+      left: 5%;
+    }
+    25% {
+      top: 60%;
+      left: 10%;
+    }
+    50% {
+      top: 15%;
+      left: 80%;
+    }
+    75% {
+      top: 70%;
+      left: 75%;
+    }
+    100% {
+      top: 5%;
+      left: 5%;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  #custom-ad-container {
+    width: 120px;
+    animation-duration: 18s, 3s, 20s;
+  }
+
+  .ad-image-container {
+    height: 150px;
+  }
+
+  .ad-text {
+    padding: 8px;
+  }
+
+  .ad-text h4 {
+    font-size: 13px;
+  }
+
+  .ad-text p {
+    font-size: 10px;
+  }
+}
+/* ==================== 碰撞弹窗式浮动广告样式结束 ==================== */
+
+/* ==================== 自定义鼠标指针样式 ==================== */
+/* 通用默认指针 (通常为箭头) */
+body,
+html {
+  cursor:
+    url("https://cdn.jsdelivr.net/gh/Tomotoes/images/blog/default.cur"),
+    url("https://cdn.jsdelivr.net/gh/TRHX/CDN-for-itrhx.com@2.1.6/images/mouse.cur"),
+    auto;
+}
+
+/* 链接和按钮的悬停指针 (通常为小手) */
+a:hover,
+button:hover,
+.hope-icon-button,
+[role="button"] {
+  cursor:
+    url("https://cdn.jsdelivr.net/gh/Tomotoes/images/blog/pointer.cur"),
+    url("https://cdn.jsdelivr.net/gh/TRHX/CDN-for-itrhx.com@2.1.6/cursor/link.cur"),
+    pointer;
+}
+
+/* 文本输入框指针 (I字形) */
+input[type="text"],
+input[type="password"],
+textarea {
+  cursor:
+    url("https://cdn.jsdelivr.net/gh/Tomotoes/images/blog/text.cur"),
+    url("https://cdn.jsdelivr.net/gh/TRHX/CDN-for-itrhx.com@2.1.6/cursor/text.cur"),
+    text;
+}
+
+/* 文本输入框获得焦点时的指针 */
+input[type="text"]:focus,
+input[type="password"]:focus,
+textarea:focus {
+  cursor:
+    url("https://cdn.jsdelivr.net/gh/Tomotoes/images/blog/text-select.cur"),
+    url("https://cdn.jsdelivr.net/gh/TRHX/CDN-for-itrhx.com@2.1.6/cursor/text.cur"),
+    text;
+}
+
+/* 下拉选择框指针 */
+select {
+  cursor:
+    url("https://cdn.jsdelivr.net/gh/Tomotoes/images/blog/pointer.cur"),
+    url("https://cdn.jsdelivr.net/gh/TRHX/CDN-for-itrhx.com@2.1.6/cursor/link.cur"),
+    pointer;
+}
+
+/* 代码块指针 (通常与默认相同) */
+code,
+pre code {
+  cursor:
+    url("https://cdn.jsdelivr.net/gh/Tomotoes/images/blog/default.cur"),
+    url("https://cdn.jsdelivr.net/gh/TRHX/CDN-for-itrhx.com@2.1.6/images/mouse.cur"),
+    default;
+}
+/* ==================== 自定义鼠标指针样式结束 ==================== */
+
+/* ==================== 嵌入式公告栏样式 ==================== */
+#custom-announcement-card {
+  width: min(96%, 940px) !important;
+  margin: 8px auto 20px auto !important;
+  padding: var(--hope-space-4) var(--hope-space-6) !important;
+  border-radius: var(--hope-radii-xl) !important;
+  box-shadow: var(--hope-shadows-lg) !important;
+  animation: fadeInUp 0.5s ease !important;
+  position: relative !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+}
+
+.hope-ui-light #custom-announcement-card {
+  background-color: rgba(255, 255, 255, 0.4) !important;
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+.hope-ui-dark #custom-announcement-card {
+  background-color: rgba(0, 0, 0, 0.4) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.announcement-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+.hope-ui-light .announcement-header {
+  border-bottom-color: rgba(0, 0, 0, 0.1);
+  color: #2d3748;
+}
+.hope-ui-dark .announcement-header {
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+}
+
+.announcement-body {
+  font-family: LXGW WenKai;
+  line-height: 1.6;
+  font-size: 14px;
+}
+.announcement-body a {
+  color: #409eff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.announcement-body a:hover {
+  text-decoration: underline;
+}
+.announcement-body strong {
+  color: #f56565;
+}
+.announcement-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 10px 0;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  display: block;
+}
+.hope-ui-dark .announcement-body img {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+  #custom-announcement-card {
+    width: min(94%, 100%) !important;
+    margin: 6px auto 16px auto !important;
+    padding: var(--hope-space-3) var(--hope-space-4) !important;
+  }
+}
+/* ==================== 嵌入式公告栏样式结束 ==================== */
+
+/* ==================== 永久封禁界面样式 ==================== */
+#permanentBanMask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 1000001;
+  display: none;
+  overflow: hidden;
+  font-family: LXGW WenKai;
+}
+
+#banPopup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.1);
+  width: 90%;
+  height: 90%;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  animation: banPopupAppear 1.5s cubic-bezier(0.68, -0.55, 0.27, 1.55)
+    forwards;
+}
+
+@keyframes banPopupAppear {
+  0% {
+    transform: translate(-50%, -50%) scale(0.1);
+    opacity: 0;
+    border-radius: 50%;
+  }
+  20% {
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 1;
+    border-radius: 30px;
+  }
+  40% {
+    transform: translate(-50%, -50%) scale(0.95);
+  }
+  60% {
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+  80% {
+    transform: translate(-50%, -50%) scale(0.98);
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    border-radius: 30px;
+  }
+}
+
+.ban-content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.ban-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #ff4444;
+  text-shadow: 0 5px 15px rgba(255, 0, 0, 0.3);
+  position: relative;
+  z-index: 2;
+}
+
+.ban-image-container {
+  width: 100%;
+  height: 60%;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.ban-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.ban-contact-btn {
+  position: absolute;
+  right: 30px;
+  bottom: 30px;
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 36px;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  animation: pulseBtn 2s infinite;
+}
+
+.ban-contact-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.6);
+}
+
+@keyframes pulseBtn {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.ban-timer {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  #banPopup {
+    width: 95%;
+    height: 95%;
+    border-radius: 20px;
+  }
+
+  .ban-content {
+    padding: 20px;
+  }
+
+  .ban-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .ban-image-container {
+    height: 50%;
+  }
+
+  .ban-contact-btn {
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+    right: 20px;
+    bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ban-title {
+    font-size: 28px;
+  }
+
+  .ban-content {
+    padding: 15px;
+  }
+
+  #banPopup {
+    border-radius: 15px;
+  }
+}
+/* ==================== 永久封禁界面样式结束 ==================== */
+/* ==================== Alist文件列表悬停特效 ==================== */
+/* 基础悬停效果增强 */
+.obj-box .item,
+.item {
+  transition: all 0.2s ease !important;
+  position: relative;
+  border-radius: var(--hope-radii-md) !important;
+}
+
+/* 颤抖动画关键帧 - 基础颤抖 */
+@keyframes shakeBase {
+  0%,
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(-1px) translateY(-1px);
+  }
+  50% {
+    transform: translateX(1px) translateY(1px);
+  }
+  75% {
+    transform: translateX(-1px) translateY(1px);
+  }
+}
+
+/* 中等颤抖 */
+@keyframes shakeMedium {
+  0%,
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(-2px) translateY(-2px);
+  }
+  50% {
+    transform: translateX(2px) translateY(2px);
+  }
+  75% {
+    transform: translateX(-2px) translateY(2px);
+  }
+}
+
+/* 强烈颤抖 */
+@keyframes shakeStrong {
+  0%,
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(-3px) translateY(-3px);
+  }
+  50% {
+    transform: translateX(3px) translateY(3px);
+  }
+  75% {
+    transform: translateX(-3px) translateY(3px);
+  }
+}
+
+/* 悬停状态 - 初始突出显示 */
+.obj-box .item:hover,
+.item:hover {
+  transform: scale(1.02);
+  z-index: 10;
+  position: relative;
+}
+
+/* 特效激活时的样式 */
+.item.shaking {
+  animation-play-state: running !important;
+  z-index: 20 !important;
+  position: relative !important;
+}
+
+.item.rgb-effect {
+  animation: rpgRgbEffect 0.3s linear infinite !important;
+  z-index: 30 !important;
+  position: relative !important;
+  transform: scale(1.05) !important;
+  border-radius: var(--hope-radii-lg) !important;
+}
+
+/* 白天模式下的文件项基础样式 */
+.hope-ui-light .obj-box .item,
+.hope-ui-light .item {
+  transition: all 0.3s ease !important;
+}
+
+/* 夜间模式下的文件项基础样式 */
+.hope-ui-dark .obj-box .item,
+.hope-ui-dark .item {
+  transition: all 0.3s ease !important;
+}
+
+/* 夜间模式下的RGB效果增强 */
+.hope-ui-dark .item.rgb-effect {
+  animation: rpgRgbEffect 0.25s linear infinite !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+/* ==================== Alist文件列表悬停特效结束 ==================== */
+
+/* ==================== 隐藏测试方块样式 ==================== */
+/* 隐藏测试方块但保留文件列表悬停效果 */
+.shaking-element {
+  display: none !important; /* 隐藏测试方块 */
+  visibility: hidden !important;
+}
+
+/* 但保留文件列表的悬停特效 */
+.obj-box .item:hover,
+.item:hover {
+  /* 保留原始效果 */
+}
+/* ==================== 隐藏测试方块样式结束 ==================== */
+/* ==================== 音乐播放器修复样式 ==================== */
+/* 确保列表按钮可点击 */
+.aplayer-list-btn {
+  cursor: pointer !important;
+}
+
+/* 列表折叠时的按钮图标方向 */
+.aplayer-list-btn .aplayer-icon {
+  transition: transform 0.3s ease !important;
+}
+
+.aplayer.aplayer-withlist .aplayer-list {
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease !important;
+}
+
+/* 确保播放器在左侧显示且列表默认折叠 */
+.aplayer.aplayer-withlist {
+  left: 0 !important;
+  bottom: 20px !important;
+  width: 300px !important;
+}
+
+.aplayer.aplayer-withlist .aplayer-list {
+  display: none !important; /* 默认隐藏 */
+  max-height: 400px !important;
+  overflow-y: auto !important;
+}
+
+/* 列表展开时的样式 */
+.aplayer.aplayer-withlist.aplayer-list-mini .aplayer-list {
+  display: block !important;
+}
